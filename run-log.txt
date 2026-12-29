@@ -1,0 +1,13 @@
+TASK 03 - TEST SENSOR LOGIC
+Execution evidence
+Processed 24 records. Output: /mnt/data/Task03_Test_Sensor_Logic/test-results.csv
+Input records processed: 24
+Classification counts:
+- OUT_OF_RANGE_ABOVE_THRESHOLD: 13
+- WITHIN_THRESHOLD: 11
+
+Validation cases:
+- T01 Normal input: PASS (expected=WITHIN_THRESHOLD; observed=WITHIN_THRESHOLD)
+- T02 Missing value: PASS (expected=MISSING_REQUIRED_FIELD; observed=MISSING_REQUIRED_FIELD)
+- T03 Above-threshold reading: PASS (expected=OUT_OF_RANGE_ABOVE_THRESHOLD; observed=OUT_OF_RANGE_ABOVE_THRESHOLD)
+- T04 Negative value constraint: PASS (expected=INVALID_NEGATIVE_VALUE; observed=INVALID_NEGATIVE_VALUE)

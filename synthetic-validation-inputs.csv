@@ -1,0 +1,5 @@
+sample_id,timestamp,sensor,value,threshold,status
+SAMPLE-0001,2026-01-01T08:00:00Z,voltage,42,60,open
+SYNTH-T02-MISSING,2026-01-01T09:00:00Z,current,,57,open
+SYNTH-T03-ABOVE-THRESHOLD,2026-01-01T10:00:00Z,temperature,71,56,pending
+SYNTH-T04-NEGATIVE,2026-01-01T08:00:00Z,voltage,-5,60,open

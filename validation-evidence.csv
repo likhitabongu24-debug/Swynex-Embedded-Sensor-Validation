@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,WITHIN_THRESHOLD,WITHIN_THRESHOLD,PASS,Supplied practice record SAMPLE-0001; value is not above its threshold. Observed: value 42 is at or below threshold 60
+T02,Missing value,MISSING_REQUIRED_FIELD,MISSING_REQUIRED_FIELD,PASS,"Synthetic case with an empty value field; missing data must be flagged, not replaced. Observed: Missing: value"
+T03,Above-threshold reading,OUT_OF_RANGE_ABOVE_THRESHOLD,OUT_OF_RANGE_ABOVE_THRESHOLD,PASS,Supplied practice record SAMPLE-0003; reading exceeds its row threshold. Observed: value 71 exceeds threshold 56
+T04,Negative value constraint,INVALID_NEGATIVE_VALUE,INVALID_NEGATIVE_VALUE,PASS,Synthetic case; non-negative values are an explicit simulation assumption. Observed: Negative value/threshold violates documented simulation constraint
